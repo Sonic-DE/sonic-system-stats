@@ -2,7 +2,7 @@
 
 The background service that gathers live statistics about your computer, such as CPU, memory and network use, for SonicDE's monitoring tools.
 
-## Unreleased
+## 6.8.4 (2026-12-29)
 
 - On FreeBSD, the network sensors no longer use more memory the longer they run, and keep showing an interface's addresses.
 
